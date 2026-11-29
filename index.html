@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>HTML5 Canvas Artworks</title>
+    <title>My Learning Activities</title>
 
     <style>
         * {
@@ -16,7 +15,7 @@
 
         body {
             font-family: Arial, sans-serif;
-            background: #f2f5fa;
+            background: #f3f6fb;
             color: #26344a;
             min-height: 100vh;
         }
@@ -35,36 +34,60 @@
 
         header p {
             color: #d6e2f3;
-            line-height: 1.6;
+            font-size: 15px;
         }
 
         .container {
-            max-width: 850px;
+            max-width: 900px;
             margin: 60px auto;
             padding: 20px;
         }
 
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-title h2 {
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #718096;
+        }
+
         .card {
             background: white;
-            padding: 45px 25px;
+            max-width: 500px;
+            margin: auto;
+            padding: 40px 30px;
             border-radius: 16px;
             text-align: center;
             box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
         }
 
         .icon {
-            font-size: 65px;
+            font-size: 60px;
             margin-bottom: 20px;
         }
 
-        .card h2 {
+        .card h3 {
             color: #243b60;
+            font-size: 23px;
             margin-bottom: 15px;
         }
 
         .card p {
             color: #718096;
             line-height: 1.7;
+            font-size: 14px;
             margin-bottom: 25px;
         }
 
@@ -80,14 +103,6 @@
 
         .btn:hover {
             background: #1d3d68;
-            transform: translateY(-3px);
-        }
-
-        .back {
-            display: block;
-            margin-top: 25px;
-            color: #315d96;
-            text-decoration: none;
         }
 
         footer {
@@ -97,7 +112,7 @@
             font-size: 13px;
         }
 
-        @media(max-width: 600px) {
+        @media (max-width: 600px) {
             header h1 {
                 font-size: 25px;
             }
@@ -108,30 +123,31 @@
 <body>
 
     <header>
-        <h1>HTML5 Canvas Artworks</h1>
-        <p>Creative Illustrations Using HTML5 Canvas Drawing Properties</p>
+        <h1>My Learning Activities</h1>
+        <p>Exploring HTML5 Canvas and Web Graphics</p>
     </header>
 
     <main class="container">
+
+        <div class="section-title">
+            <h2>My Projects</h2>
+            <p>Select an activity below to explore my work.</p>
+        </div>
 
         <div class="card">
 
             <div class="icon">🎨</div>
 
-            <h2>My 8 Graphical Artworks</h2>
+            <h3>HTML5 Canvas Artworks</h3>
 
             <p>
-                Explore eight original graphical illustrations
-                created using HTML5 Canvas drawing techniques,
-                shapes, colors, lines, and curves.
+                Discover my eight original graphical artworks
+                created using HTML5 Canvas drawing properties,
+                including shapes, lines, colors, and curves.
             </p>
 
-            <a href="canvas_artworks.html" class="btn">
-                View My Canvas Artworks
-            </a>
-
-            <a href="../index.html" class="back">
-                ← Back to Main Homepage
+            <a href="Canvas/index.html" class="btn">
+                Explore Canvas Artworks
             </a>
 
         </div>
@@ -139,7 +155,7 @@
     </main>
 
     <footer>
-        © 2026 My HTML5 Canvas Activity
+        © 2026 My Learning Activities | Created by Stephen
     </footer>
 
 </body>
