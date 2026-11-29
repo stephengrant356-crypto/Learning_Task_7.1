@@ -1,0 +1,554 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My 8 Canvas Artworks</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f3f5f9;
+        margin: 0;
+        padding: 30px;
+        text-align: center;
+    }
+
+    h1 {
+        color: #263b59;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 200px);
+        justify-content: center;
+        gap: 25px;
+        margin-top: 30px;
+    }
+
+    .art {
+        background: white;
+        padding: 12px;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px #00000015;
+    }
+
+    canvas {
+        width: 200px;
+        height: 200px;
+        display: block;
+    }
+
+    h3 {
+        color: #34445e;
+        font-size: 15px;
+    }
+
+    @media(max-width: 950px) {
+        .gallery {
+            grid-template-columns: repeat(2, 200px);
+        }
+    }
+
+    @media(max-width: 480px) {
+        .gallery {
+            grid-template-columns: 200px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>My 8 HTML5 Canvas Artworks</h1>
+<p>Original graphical illustrations using Canvas drawing properties.</p>
+
+<div class="gallery">
+
+    <div class="art">
+        <canvas id="art1" width="200" height="200"></canvas>
+        <h3>1. Rocket Ship</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art2" width="200" height="200"></canvas>
+        <h3>2. Dream House</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art3" width="200" height="200"></canvas>
+        <h3>3. Flower Garden</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art4" width="200" height="200"></canvas>
+        <h3>4. Mountain Sunset</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art5" width="200" height="200"></canvas>
+        <h3>5. Tropical Fish</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art6" width="200" height="200"></canvas>
+        <h3>6. Hot Air Balloon</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art7" width="200" height="200"></canvas>
+        <h3>7. Sailing Boat</h3>
+    </div>
+
+    <div class="art">
+        <canvas id="art8" width="200" height="200"></canvas>
+        <h3>8. Planet Saturn</h3>
+    </div>
+
+</div>
+
+<script>
+
+// 1. ROCKET SHIP
+let c1 = document.getElementById("art1").getContext("2d");
+
+c1.fillStyle = "#dff3ff";
+c1.fillRect(0, 0, 200, 200);
+
+c1.fillStyle = "#ffcf5c";
+c1.beginPath();
+c1.arc(30, 30, 12, 0, Math.PI*2);
+c1.fill();
+
+c1.fillStyle = "#5266a8";
+c1.beginPath();
+c1.ellipse(100, 95, 27, 55, 0, 0, Math.PI*2);
+c1.fill();
+
+c1.fillStyle = "#ff6b6b";
+c1.beginPath();
+c1.moveTo(73, 65);
+c1.lineTo(100, 25);
+c1.lineTo(127, 65);
+c1.fill();
+
+c1.fillStyle = "#ff9e57";
+c1.beginPath();
+c1.moveTo(82, 135);
+c1.lineTo(65, 165);
+c1.lineTo(91, 150);
+c1.fill();
+
+c1.beginPath();
+c1.moveTo(118, 135);
+c1.lineTo(135, 165);
+c1.lineTo(109, 150);
+c1.fill();
+
+c1.fillStyle = "#9be7ff";
+c1.beginPath();
+c1.arc(100, 85, 12, 0, Math.PI*2);
+c1.fill();
+
+c1.fillStyle = "#ffb347";
+c1.beginPath();
+c1.moveTo(90, 145);
+c1.lineTo(100, 185);
+c1.lineTo(110, 145);
+c1.fill();
+
+
+// 2. DREAM HOUSE
+let c2 = document.getElementById("art2").getContext("2d");
+
+c2.fillStyle = "#e5f5ff";
+c2.fillRect(0, 0, 200, 200);
+
+c2.fillStyle = "#68b98d";
+c2.fillRect(0, 155, 200, 45);
+
+c2.fillStyle = "#f5b66b";
+c2.fillRect(48, 85, 105, 75);
+
+c2.fillStyle = "#db795e";
+c2.beginPath();
+c2.moveTo(35, 90);
+c2.lineTo(100, 35);
+c2.lineTo(166, 90);
+c2.closePath();
+c2.fill();
+
+c2.fillStyle = "#7451a6";
+c2.fillRect(88, 115, 27, 45);
+
+c2.fillStyle = "#9ce1f5";
+c2.fillRect(55, 100, 25, 25);
+
+c2.fillRect(125, 100, 20, 25);
+
+c2.strokeStyle = "#ffffff";
+c2.lineWidth = 3;
+c2.strokeRect(55, 100, 25, 25);
+c2.strokeRect(125, 100, 20, 25);
+
+c2.fillStyle = "#ffcf5c";
+c2.beginPath();
+c2.arc(170, 35, 17, 0, Math.PI*2);
+c2.fill();
+
+
+// 3. FLOWER GARDEN
+let c3 = document.getElementById("art3").getContext("2d");
+
+c3.fillStyle = "#e8f7e8";
+c3.fillRect(0, 0, 200, 200);
+
+c3.fillStyle = "#75b96d";
+c3.fillRect(0, 160, 200, 40);
+
+// Flower stem
+c3.strokeStyle = "#3e9b65";
+c3.lineWidth = 6;
+c3.beginPath();
+c3.moveTo(100, 105);
+c3.lineTo(100, 165);
+c3.stroke();
+
+// Leaves
+c3.fillStyle = "#57bd82";
+c3.beginPath();
+c3.ellipse(80, 140, 23, 10, -0.5, 0, Math.PI*2);
+c3.fill();
+
+c3.beginPath();
+c3.ellipse(120, 125, 23, 10, 0.5, 0, Math.PI*2);
+c3.fill();
+
+// Petals
+for (let i = 0; i < 8; i++) {
+    let angle = i * Math.PI/4;
+    c3.fillStyle = "#ff8eaa";
+    c3.beginPath();
+    c3.arc(
+        100 + Math.cos(angle)*25,
+        75 + Math.sin(angle)*25,
+        14, 0, Math.PI*2
+    );
+    c3.fill();
+}
+
+// Flower center
+c3.fillStyle = "#ffcf4a";
+c3.beginPath();
+c3.arc(100, 75, 17, 0, Math.PI*2);
+c3.fill();
+
+
+// 4. MOUNTAIN SUNSET
+let c4 = document.getElementById("art4").getContext("2d");
+
+c4.fillStyle = "#ffdbb5";
+c4.fillRect(0, 0, 200, 200);
+
+// Sun
+c4.fillStyle = "#ff9f68";
+c4.beginPath();
+c4.arc(145, 55, 28, 0, Math.PI*2);
+c4.fill();
+
+// Back mountain
+c4.fillStyle = "#7778ad";
+c4.beginPath();
+c4.moveTo(0, 145);
+c4.lineTo(65, 55);
+c4.lineTo(130, 145);
+c4.closePath();
+c4.fill();
+
+// Front mountain
+c4.fillStyle = "#4d628c";
+c4.beginPath();
+c4.moveTo(65, 145);
+c4.lineTo(140, 65);
+c4.lineTo(210, 145);
+c4.closePath();
+c4.fill();
+
+// Snow caps
+c4.fillStyle = "#ffffff";
+c4.beginPath();
+c4.moveTo(65, 55);
+c4.lineTo(48, 79);
+c4.lineTo(64, 73);
+c4.lineTo(78, 83);
+c4.closePath();
+c4.fill();
+
+c4.fillStyle = "#ffffff";
+c4.beginPath();
+c4.moveTo(140, 65);
+c4.lineTo(125, 86);
+c4.lineTo(141, 80);
+c4.lineTo(155, 90);
+c4.closePath();
+c4.fill();
+
+// Lake
+c4.fillStyle = "#72b9c9";
+c4.fillRect(0, 145, 200, 55);
+
+c4.strokeStyle = "#ffffff";
+c4.lineWidth = 2;
+c4.beginPath();
+c4.moveTo(25, 165);
+c4.lineTo(85, 165);
+c4.moveTo(115, 180);
+c4.lineTo(175, 180);
+c4.stroke();
+
+
+// 5. TROPICAL FISH
+let c5 = document.getElementById("art5").getContext("2d");
+
+c5.fillStyle = "#d8f5f5";
+c5.fillRect(0, 0, 200, 200);
+
+// Fish tail
+c5.fillStyle = "#ff9b59";
+c5.beginPath();
+c5.moveTo(60, 100);
+c5.lineTo(25, 75);
+c5.lineTo(25, 125);
+c5.closePath();
+c5.fill();
+
+// Fish body
+c5.fillStyle = "#ffbd59";
+c5.beginPath();
+c5.ellipse(105, 100, 58, 35, 0, 0, Math.PI*2);
+c5.fill();
+
+// Top fin
+c5.fillStyle = "#ff795f";
+c5.beginPath();
+c5.moveTo(85, 67);
+c5.lineTo(105, 42);
+c5.lineTo(125, 67);
+c5.closePath();
+c5.fill();
+
+// Bottom fin
+c5.beginPath();
+c5.moveTo(85, 133);
+c5.lineTo(105, 155);
+c5.lineTo(125, 133);
+c5.closePath();
+c5.fill();
+
+// Scales
+c5.strokeStyle = "#ffffff";
+c5.lineWidth = 3;
+
+for (let x = 80; x <= 125; x += 18) {
+    c5.beginPath();
+    c5.arc(x, 100, 8, 0, Math.PI);
+    c5.stroke();
+}
+
+// Eye
+c5.fillStyle = "#ffffff";
+c5.beginPath();
+c5.arc(145, 90, 9, 0, Math.PI*2);
+c5.fill();
+
+c5.fillStyle = "#263b59";
+c5.beginPath();
+c5.arc(148, 90, 4, 0, Math.PI*2);
+c5.fill();
+
+// Bubbles
+c5.strokeStyle = "#65c8d0";
+c5.lineWidth = 2;
+
+c5.beginPath();
+c5.arc(45, 35, 8, 0, Math.PI*2);
+c5.stroke();
+
+c5.beginPath();
+c5.arc(65, 20, 5, 0, Math.PI*2);
+c5.stroke();
+
+
+// 6. HOT AIR BALLOON
+let c6 = document.getElementById("art6").getContext("2d");
+
+c6.fillStyle = "#e7f5ff";
+c6.fillRect(0, 0, 200, 200);
+
+// Clouds
+c6.fillStyle = "#ffffff";
+c6.beginPath();
+c6.arc(40, 45, 15, 0, Math.PI*2);
+c6.arc(58, 40, 19, 0, Math.PI*2);
+c6.arc(77, 47, 14, 0, Math.PI*2);
+c6.fill();
+
+// Balloon
+c6.fillStyle = "#e76f8a";
+c6.beginPath();
+c6.ellipse(100, 85, 43, 55, 0, 0, Math.PI*2);
+c6.fill();
+
+// Balloon stripes
+c6.strokeStyle = "#ffc4c8";
+c6.lineWidth = 7;
+
+c6.beginPath();
+c6.moveTo(100, 33);
+c6.lineTo(100, 137);
+c6.moveTo(75, 43);
+c6.lineTo(87, 135);
+c6.moveTo(125, 43);
+c6.lineTo(113, 135);
+c6.stroke();
+
+// Ropes
+c6.strokeStyle = "#76533d";
+c6.lineWidth = 2;
+
+c6.beginPath();
+c6.moveTo(75, 130);
+c6.lineTo(85, 160);
+c6.moveTo(125, 130);
+c6.lineTo(115, 160);
+c6.stroke();
+
+// Basket
+c6.fillStyle = "#a96e45";
+c6.fillRect(82, 157, 36, 25);
+
+// Basket lines
+c6.strokeStyle = "#f5c18b";
+c6.strokeRect(82, 157, 36, 25);
+
+
+// 7. SAILING BOAT
+let c7 = document.getElementById("art7").getContext("2d");
+
+c7.fillStyle = "#c9efff";
+c7.fillRect(0, 0, 200, 200);
+
+// Sun
+c7.fillStyle = "#ffcb55";
+c7.beginPath();
+c7.arc(160, 35, 20, 0, Math.PI*2);
+c7.fill();
+
+// Water
+c7.fillStyle = "#56b6d6";
+c7.fillRect(0, 125, 200, 75);
+
+// Waves
+c7.strokeStyle = "#ffffff";
+c7.lineWidth = 3;
+
+for (let y = 145; y <= 185; y += 20) {
+    c7.beginPath();
+    c7.moveTo(10, y);
+    c7.quadraticCurveTo(35, y-12, 60, y);
+    c7.quadraticCurveTo(85, y+12, 110, y);
+    c7.stroke();
+}
+
+// Mast
+c7.strokeStyle = "#75513b";
+c7.lineWidth = 5;
+c7.beginPath();
+c7.moveTo(100, 35);
+c7.lineTo(100, 135);
+c7.stroke();
+
+// Sail
+c7.fillStyle = "#ffffff";
+c7.beginPath();
+c7.moveTo(95, 45);
+c7.lineTo(45, 120);
+c7.lineTo(95, 120);
+c7.closePath();
+c7.fill();
+
+c7.fillStyle = "#ff9f68";
+c7.beginPath();
+c7.moveTo(105, 55);
+c7.lineTo(150, 120);
+c7.lineTo(105, 120);
+c7.closePath();
+c7.fill();
+
+// Boat
+c7.fillStyle = "#8c583d";
+c7.beginPath();
+c7.moveTo(35, 125);
+c7.lineTo(165, 125);
+c7.lineTo(145, 155);
+c7.lineTo(55, 155);
+c7.closePath();
+c7.fill();
+
+
+// 8. PLANET SATURN
+let c8 = document.getElementById("art8").getContext("2d");
+
+c8.fillStyle = "#202b50";
+c8.fillRect(0, 0, 200, 200);
+
+// Stars
+c8.fillStyle = "#ffffff";
+
+for (let i = 0; i < 20; i++) {
+    let x = (i * 37 + 13) % 200;
+    let y = (i * 53 + 17) % 200;
+
+    c8.beginPath();
+    c8.arc(x, y, 1.5, 0, Math.PI*2);
+    c8.fill();
+}
+
+// Planet ring behind
+c8.strokeStyle = "#d9a86c";
+c8.lineWidth = 12;
+
+c8.beginPath();
+c8.ellipse(100, 105, 82, 28, -0.3, 0, Math.PI*2);
+c8.stroke();
+
+// Planet
+c8.fillStyle = "#e9b875";
+c8.beginPath();
+c8.arc(100, 100, 43, 0, Math.PI*2);
+c8.fill();
+
+// Planet stripes
+c8.strokeStyle = "#c98958";
+c8.lineWidth = 5;
+
+c8.beginPath();
+c8.moveTo(65, 88);
+c8.quadraticCurveTo(100, 100, 135, 88);
+c8.moveTo(60, 110);
+c8.quadraticCurveTo(100, 122, 140, 110);
+c8.stroke();
+
+// Ring foreground
+c8.strokeStyle = "#f5d39b";
+c8.lineWidth = 5;
+
+c8.beginPath();
+c8.ellipse(100, 105, 82, 28, -0.3, 0.1, Math.PI-0.1);
+c8.stroke();
+
+</script>
+
+</body>
+</html>
